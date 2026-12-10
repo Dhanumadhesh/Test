@@ -1,8 +1,8 @@
-name: First Github Actions Workflow
+﻿name: First Github Actions Workflow
 
 on:
   push:
-    branches: 
+    branches:
       - main
 
 jobs:
@@ -15,5 +15,5 @@ jobs:
       - name: Display current directory
         run: pwd
 
-      - name: Display current directory
+      - name: List files
         run: ls -la
