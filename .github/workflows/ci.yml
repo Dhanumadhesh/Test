@@ -1,4 +1,4 @@
-﻿Get-Content .github\workflows\ci.ymlname: Backend CI
+﻿name: Backend CI
 
 on:
   push:
