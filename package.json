@@ -6,7 +6,7 @@
   "scripts": {
     "start": "node server.js",
     "dev": "node --watch-path=./server.js --watch-path=./routes --watch-path=./model server.js",
-    "test": "node --env-file=.env --experimental-vm-modules node_modules/jest/bin/jest.js",
+    "test": "node --env-file-if-exists=.env --experimental-vm-modules node_modules/jest/bin/jest.js",
     "test:integration": "node --env-file=.env.test --experimental-vm-modules node_modules/jest/bin/jest.js"
   },
   "keywords": [],
